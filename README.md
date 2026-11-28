@@ -12,6 +12,36 @@
 
 ---
 
+## Dashboard & Hardware Showcase
+
+![TerraMind Live Command Center](docs/screenshots/01-command-center-live.jpg)
+*Live Command Center receiving real-time ESP32 soil moisture, temperature, humidity, VPD stress (`2.92 kPa`), rolling average window (`Last 6 / 12 / 24`), and threshold-marked trend chart.*
+
+| Real ESP32 Hardware Prototype | AI Farming Agent (Voice + Actions) |
+| :---: | :---: |
+| ![ESP32 Hardware Setup](docs/screenshots/08-hardware-setup.jpg) | ![AI Farming Agent](docs/screenshots/03-ai-farming-agent.png) |
+| *ESP32 Dev Module + Capacitive Soil Moisture V2.0 + DHT11 + Relay + Submersible Pump* | *Context-aware Groq AI with multilingual voice (`EN / HI / Hinglish`), Daily Brief & confirmable actions* |
+
+| Smart Water & Pump Runtime Solver | Irrigation Control & Hysteresis Guardrails |
+| :---: | :---: |
+| ![Smart Water Solver](docs/screenshots/04-water-solver.jpg) | ![Irrigation Control](docs/screenshots/06-irrigation-control.png) |
+| *Area/pot presets, 10s cup test calibration, tank check & rain-skip savings* | *AUTO ON/OFF hysteresis (`35%–60%`), manual override, 5s pulse & emergency stop* |
+
+<details>
+<summary><strong>More Views: Hardware Standby, Irrigation Planner &amp; 1,000-Reading Analytics</strong></summary>
+
+| Hardware Standby Mode | Irrigation Planner &amp; Pump Timers |
+| :---: | :---: |
+| ![Hardware Standby](docs/screenshots/02-command-center-standby.jpg) | ![Irrigation Planner](docs/screenshots/05-irrigation-planner.jpg) |
+| *Zero fake numbers — shows explicit STANDBY until live ESP32 packets arrive* | *Daily/one-time `HH:MM` timers with auto moisture-skip & tank/rain planner* |
+
+![Advanced Analytics](docs/screenshots/07-analytics.jpg)
+*Full historical telemetry timeline across 1,000+ SQLite readings with CSV export.*
+
+</details>
+
+---
+
 ## System Architecture
 
 ```mermaid
@@ -111,6 +141,8 @@ TerraMind/
 ├── esp32/
 │   └── terramind_esp32/
 │       └── terramind_esp32.ino
+├── docs/
+│   └── screenshots/         # Dashboard & hardware prototype images
 ├── .env.example
 ├── .gitignore
 └── LICENSE
